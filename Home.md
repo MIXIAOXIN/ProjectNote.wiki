@@ -8,7 +8,7 @@
 * boost （安装pcl后已有）
 * gdal （安装pcl后已有）
 * json \
-    `sudo apt-get install libjsoncpp-dev`
+    `sudo apt-get install libjsoncpp-dev` \
     `sudo ln -s /usr/include/jsoncpp/json/ /usr/include/json`
 * dxf
 * shapelib （克隆github仓库后编译）
