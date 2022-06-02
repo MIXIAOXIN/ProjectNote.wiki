@@ -2,4 +2,12 @@
 基础库：
 * pcl \
     `sudo apt install libpcl-dev`
-* opencv
+* opencv \
+    `sudo apt update`\
+    `sudo apt install libopencv-dev python3-opencv`
+* boost
+* gdal
+* json
+* dxf
+
+
