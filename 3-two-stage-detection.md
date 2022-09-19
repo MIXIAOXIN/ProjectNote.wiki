@@ -2,7 +2,7 @@
 
 # 1st stage
 
-# 2nd stage
+# 2nd stage （以FPN为backbone）
 基于region proposal network提取出的proposals，进一步优化proposal的几何位置参数和物体类别。
 
 ## RoI box feature extractor
@@ -19,6 +19,11 @@
 
 
 ## RoI box predictor
+### Head1:classification
+直接线性输出为N个类别
 
+### Head2:bounding box regression parameters
+直接线性输出为N*4个回归参数。其中，当每个类别单独回归几何参数时，N为类别数量；当不区分类别回归bounding box的参数时，N为2，即回归2*4=8个参数。
+Q：为什么是2呢？
 
 
