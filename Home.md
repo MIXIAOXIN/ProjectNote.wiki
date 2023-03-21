@@ -11,6 +11,7 @@
     `sudo apt-get install libjsoncpp-dev` \
     `sudo ln -s /usr/include/jsoncpp/json/ /usr/include/json`
 * dxf
+    `sudo apt-get install libdxflib-dev`
 * shapelib （克隆github仓库后编译）
 * libLas （go to the libLas github）
 
