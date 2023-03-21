@@ -19,5 +19,6 @@
     `make install`
 * libLas （go to the libLas github）
 
-
+* CGAL \
+    `sudo apt-get install libcgal-dev`
 
