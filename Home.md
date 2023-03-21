@@ -12,7 +12,11 @@
     `sudo ln -s /usr/include/jsoncpp/json/ /usr/include/json`
 * dxf \
     `sudo apt-get install libdxflib-dev`
-* shapelib （克隆github仓库后编译）
+* shapelib （克隆github仓库后编译） \
+    `git clone https://github.com/OSGeo/shapelib.git ` \
+    `cmake .`  \
+    `make` \
+    `make install`
 * libLas （go to the libLas github）
 
 
