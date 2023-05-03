@@ -9,6 +9,8 @@
 ## Peer
 1.runsheng xu: https://derrickxunu.github.io/  \
 2.Yiming Li : https://roboticsyimingli.github.io/  \
-3. https://wp.nyu.edu/arpl/  \
+3. https://wp.nyu.edu/arpl/ \
 4.siheng chen: https://siheng-chen.github.io/#about  \
-workshop： https://coperception.github.io/
+
+## workshop 
+1. https://coperception.github.io/
