@@ -1,5 +1,9 @@
 点云处理基本环境配置
 基础库：
+* cmake \
+    `sudo apt install cmake` \
+    `sudo apt-get install build-essential`
+
 * pcl \
     `sudo apt install libpcl-dev`
 * opencv \
@@ -18,6 +22,8 @@
     `make` \
     `make install`
 * libLas （go to the libLas github）
+    `git clone https://github.com/libLas/libLas.git ` \
+    follow the instructions on the home page: https://liblas.org/compilation.html#using-unix-makefiles-on-linux
 
 * CGAL \
     `sudo apt-get install libcgal-dev`
