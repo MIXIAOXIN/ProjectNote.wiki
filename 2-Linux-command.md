@@ -13,11 +13,12 @@ docker相当于一个独立的虚拟机，为代码创造一个不受底层操�
 `docker ps -a #查看所有容器状态`   \
 `docker exec -it <your_container_name> /bin/bash # 进入容器方式1 `  \
 `ssh -p <host_port> root@<local_ip> # 进入容器方式2：根据端口` \
-`docker stop <container_id> \
-docker restart <container_id> `
-`docker commit <container_name or container_id> <image_repo_name>:<image_tag> # 导出容器环境至镜像`
-`docker save <image_id or image_repo_and_tag> -o <filename>.tar #保存image至物理机`
-`docker load -i <filename>.tar #加载镜像至物理机`
+`docker stop <container_id> #停止container` \
+`docker restart <container_id> #重新启动container`  \
+`docker commit <container_name or container_id> <image_repo_name>:<image_tag> # 导出容器环境至镜像`  \
+`docker save <image_id or image_repo_and_tag> -o <filename>.tar #保存image至物理机`  \
+`docker load -i <filename>.tar #加载镜像至物理机` \
+一般可在vs code中编辑代码。
 
 # Annaconda
 conda可视为管理python包的工具。
