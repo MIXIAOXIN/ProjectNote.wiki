@@ -20,5 +20,10 @@ docker相当于一个独立的虚拟机，为代码创造一个不受底层操�
 `docker load -i <filename>.tar #加载镜像至物理机` \
 一般可在vs code中编辑代码。
 
+## vs code中debug代码：
+（1）配置sshserver, sshclient,openssh等； \
+（2）在vs code中先通过ssh（ctrl+shift+P）连接运行中的container： `ssh -p 40001 root@127.0.0.1` \
+（3）连接上ssh之后，（ctrl+shift+P）输入：python interpreter，然后选择合适的bin路径下的python.
+
 # Annaconda
 conda可视为管理python包的工具。
