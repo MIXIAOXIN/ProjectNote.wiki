@@ -24,6 +24,23 @@ docker相当于一个独立的虚拟机，为代码创造一个不受底层操�
 （1）配置sshserver, sshclient,openssh等； \
 （2）在vs code中先通过ssh（ctrl+shift+P）连接运行中的container： `ssh -p 40001 root@127.0.0.1` \
 （3）连接上ssh之后，（ctrl+shift+P）输入：python interpreter，然后选择合适的bin路径下的python.
+（4）vs code中加参数调试python程序： \
+* 点击左侧的debug图标，弹出launch.json文件，配置其中的configuration字段：
+`"configurations": [`
+        `{`
+            `"name": "python: configs/bemapnet_nuscenes_swint.py",`
+            `"type": "python",`
+            `"request": "launch",`
+            `"python": "${command:python.interpreterPath}",`
+            `"args": [`
+                `"-d", "0",`
+                `"--eval",`
+                `"--ckpt", "assets/weights/bemapnet_nuscenes_swint_ep30_model.pth"`
+              `],      `
+            `"program": "${file}",`
+            `"console": "integratedTerminal",`
+            `"env": {"PYTHONPATH": "${workspaceFolder}/libs/"}`
+                    `]`
 
 # Annaconda
 conda可视为管理python包的工具。
