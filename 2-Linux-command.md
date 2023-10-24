@@ -40,7 +40,7 @@ docker相当于一个独立的虚拟机，为代码创造一个不受底层操�
             `"program": "${file}",`\
             `"console": "integratedTerminal",`\
             `"env": {"PYTHONPATH": "${workspaceFolder}/libs/"}`\
-                    `]`\
+                    `]`
 
 # Annaconda
 conda可视为管理python包的工具。
