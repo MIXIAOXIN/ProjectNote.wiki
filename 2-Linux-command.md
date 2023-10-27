@@ -7,6 +7,11 @@
 
 # Docker
 docker相当于一个独立的虚拟机，为代码创造一个不受底层操作系统的环境，一般又基础的image实例化container，并在container内部做一系列操作。
+\
+一般的仓库代码对于cuda toolkit （nvcc）或pytorch的版本有要求，则根据需要至docker hub的pytorch页面查找相应的版本
+`docker pull 'image that I need'` \
+一般情况下不需要下载带有特定ubuntu系统编号的image，这会带来额外的image存储开支。
+\
 常用的命令：\
 `docker run -itd -v <absolute_path_on_host_compter>:</workspace_of_this_container> --gpus all -p <host_port>:<container_port> --ipc=host --name <your_container_name> <image_name> ` 
 \
