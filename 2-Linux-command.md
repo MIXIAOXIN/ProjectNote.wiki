@@ -46,6 +46,12 @@ docker相当于一个独立的虚拟机，为代码创造一个不受底层操�
             `"console": "integratedTerminal",`\
             `"env": {"PYTHONPATH": "${workspaceFolder}/libs/"}`\
                     `]`
+# VSCode & C++ cmake代码
+（1）安装vs code中编译代码依赖的第三方库：'sudo apt-get install xxxx' \
+（2）安装vs code插件： code runner、xmamke等 \
+（3）点左侧工具列表中的build，在弹出的配置里选择gcc等，开始编译cmakelist.txt \
+（4）针对某一个main文件，点击右上角的编译按钮。 \
+
 
 # Annaconda
 conda可视为管理python包的工具。
