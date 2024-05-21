@@ -44,7 +44,8 @@ docker相当于一个独立的虚拟机，为代码创造一个不受底层操�
               `],      `\
             `"program": "${file}",`\
             `"console": "integratedTerminal",`\
-            `"env": {"PYTHONPATH": "${workspaceFolder}/libs/"}`\
+            `"cmd":"${workspaceFolder}"`,\    # 设置调试目录为当前目录
+            `"env": {"PYTHONPATH": "${workspaceFolder}/libs/"}${workspaceFolder}${env:PYTHONPATH}`\ # 设置代码运行环境
                     `]`
 # VSCode & C++ cmake代码
 （1）安装vs code中编译代码依赖的第三方库：'sudo apt-get install xxxx' \
