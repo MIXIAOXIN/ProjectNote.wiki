@@ -67,8 +67,8 @@ conda可视为管理python包的工具。
 `sudo chmod a+r /usr/local/cuda-11.8/include/cudnn*.h /usr/local/cuda-11.8/lib64/libcudnn*` \
 （3）设置环境变量：
 `export PATH=/usr/local/cuda/bin:${PATH:+:${PATH}}` \
-`export LD_LIBRARY_PATH=/usr/local/cuda/lib64:/usr/local/cuda/extras/CUPTI/lib64:${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}` \
+`export LD_LIBRARY_PATH=/usr/local/cuda/lib64:/usr/local/cuda/extras/CUPTI/lib64:${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}`  \
 （4）设置CUDA路径：\
 `sudo rm /usr/local/cuda` \ 
-`sudo ln -s /usr/local/cuda-11.8 /usr/local/cuda`\
+`sudo ln -s /usr/local/cuda-11.8 /usr/local/cuda` \
  `source ~/.bashrc # 启动环境变量`
