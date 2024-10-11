@@ -66,10 +66,18 @@ conda可视为管理python包的工具。
 `sudo cp lib64/libcudnn* /usr/local/cuda-11.8/lib64`    \          
 `sudo chmod a+r /usr/local/cuda-11.8/include/cudnn*.h /usr/local/cuda-11.8/lib64/libcudnn*` \
 （3）设置环境变量：
-`export PATH=/usr/local/cuda/bin:${PATH:+:${PATH}}` \
-`export LD_LIBRARY_PATH=/usr/local/cuda/lib64:/usr/local/cuda/extras/CUPTI/lib64:${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}`  \
+`export PATH=/usr/local/cuda-11.8/bin:${PATH:+:${PATH}}` \
+`export LD_LIBRARY_PATH=/usr/local/cuda-11.8/lib64:/usr/local/cuda-11.8/extras/CUPTI/lib64:${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}`  \
 （4）设置CUDA路径：\
+方案一： \
 `sudo rm /usr/local/cuda` \ 
 `sudo ln -s /usr/local/cuda-11.8 /usr/local/cuda` \
  `source ~/.bashrc # 启动环境变量`  \
+方案二： \
+在当前终端运行以下命令，改变当前终端的系统变量：
+`export PATH="/usr/local/cuda-11.8/bin:$PATH"` \
+`export LD_LIBRARY_PATH="/usr/local/cuda-11.8/lib64:$LD_LIBRARY_PATH"` \
+`export LIBRARY_PATH="/usr/local/cuda-11.8/lib64:$LIBRARY_PATH" ` \
+`export CUDA_HOME="/usr/local/cuda-11.8" ` \
+
 `nvcc --version # 查看系统运行的cuda toolkit的版本`
