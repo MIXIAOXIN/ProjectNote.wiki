@@ -58,6 +58,17 @@ docker相当于一个独立的虚拟机，为代码创造一个不受底层操�
 conda可视为管理python包的工具。
 
 # Ubuntu 系统中安装多个CUDA及CUDNN
-（1）下载需要的CUDA toolkit版本，并安装，安装的时候只选择toolkit，不选择driver；
-（2）根据CUDA Toolkit版本，下载需要的CUDNN版本（https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/linux-x86_64/），然后安装；
-（3）路径设置：
+（1）下载需要的CUDA toolkit版本，并安装，安装的时候只选择toolkit，不选择driver；\
+（2）根据CUDA Toolkit版本，下载需要的CUDNN版本（https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/linux-x86_64/），然后安装；\
+`tar -xvf cudnn-linux-x86_64*  # 解压`
+`cd cudnn-linux-x86_64*`
+`sudo cp include/cudnn*.h /usr/local/cuda-11.8/include
+sudo cp lib64/libcudnn* /usr/local/cuda-11.8/lib64`
+`sudo chmod a+r /usr/local/cuda-11.8/include/cudnn*.h /usr/local/cuda-11.8/lib64/libcudnn*`
+（3）设置环境变量：
+`export PATH=/usr/local/cuda/bin:${PATH:+:${PATH}} \
+export LD_LIBRARY_PATH=/usr/local/cuda/lib64:/usr/local/cuda/extras/CUPTI/lib64:${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}` \
+（4）设置CUDA路径：
+`sudo rm /usr/local/cuda \
+ sudo ln -s /usr/local/cuda-11.8 /usr/local/cuda
+ source ~/.bashrc # 启动环境变量`
