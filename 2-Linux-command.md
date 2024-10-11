@@ -71,4 +71,5 @@ conda可视为管理python包的工具。
 （4）设置CUDA路径：\
 `sudo rm /usr/local/cuda` \ 
 `sudo ln -s /usr/local/cuda-11.8 /usr/local/cuda` \
- `source ~/.bashrc # 启动环境变量`
+ `source ~/.bashrc # 启动环境变量`  \
+`nvcc --version # 查看系统运行的cuda toolkit的版本`
