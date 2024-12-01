@@ -47,6 +47,12 @@ docker相当于一个独立的虚拟机，为代码创造一个不受底层操�
             `"cmd":"${workspaceFolder}"`,\    # 设置调试目录为当前目录
             `"env": {"PYTHONPATH": "${workspaceFolder}/libs/"}${workspaceFolder}${env:PYTHONPATH}`\ # 设置代码运行环境
                     `]`
+  运行代码时报错：无法load项目中位于其他子目录的函数
+  <\br>
+  原因一：子目录未加__init__.py
+  <br>
+  原因二：python工作路径设置错误，设置当前项目的python工作根目录，索引其他文件函数时，以该路径为根目录；设置方法,再当前终端输入以下
+  `export PYTHONPATH=/current/path`
 # VSCode & C++ cmake代码
 （1）安装vs code中编译代码依赖的第三方库：'sudo apt-get install xxxx' \
 （2）安装vs code插件： code runner、xmamke等 \
