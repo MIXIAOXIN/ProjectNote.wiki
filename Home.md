@@ -9,6 +9,7 @@
 * opencv \
     `sudo apt update`\
     `sudo apt install libopencv-dev python3-opencv`
+    `sudo ln -s /usr/include/opencv4/opencv2 /usr/include/.`
 * boost （安装pcl后已有）
 * gdal （安装pcl后已有）
 * json \
