@@ -1,3 +1,7 @@
+# 森林植被
+## 数据集
+1. 全球湿地数据集：https://data-starcloud.pcl.ac.cn/iearthdata/60
+
 # 协同感知
 ## 数据集
 1.清华大学： https://thudair.baai.ac.cn/index \
